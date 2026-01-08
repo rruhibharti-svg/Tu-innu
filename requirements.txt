@@ -1,0 +1,8 @@
+Flask
+pycryptodome
+requests
+protobuf
+PyJWT
+aiohttp
+pytz
+telebot
